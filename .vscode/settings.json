@@ -1,0 +1,8 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": [".releaserc", ".releaserc.json", "release.config.json"],
+      "schema": {}
+    }
+  ]
+}

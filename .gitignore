@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+
+# Node
+node_modules/
+
+# Environment
+.env
+
+# ChromaDB
+chroma_store/
+
+# WhatsApp Web.js
+.wwebjs_auth/
+.wwebjs_cache/
+seeds/*.txt
