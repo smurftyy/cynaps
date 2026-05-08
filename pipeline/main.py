@@ -1,4 +1,7 @@
 import logging
+import os
+os.environ["TRANSFORMERS_OFFLINE"] = "1"
+os.environ["HF_DATASETS_OFFLINE"] = "1"
 from typing import Optional
 
 from fastapi import FastAPI

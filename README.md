@@ -251,6 +251,10 @@ Screenshot placeholder for your Obsidian graph view:
 [ Add screenshot here: Obsidian Graph View showing Courses-Index connected to course hubs and imported notes ]
 ```
 
+### Backlog Sync
+
+On every startup the listener automatically fetches up to 100 missed messages from your Me chat and processes them through the pipeline. This covers any messages sent during downtime. A `last_sync.json` file is created in `listener/` to track the last processed timestamp — this file is excluded from git.
+
 ## Customizing Course Codes
 
 To add a new course, update three things:

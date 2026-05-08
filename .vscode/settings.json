@@ -4,5 +4,6 @@
       "fileMatch": [".releaserc", ".releaserc.json", "release.config.json"],
       "schema": {}
     }
-  ]
+  ],
+  "python.defaultInterpreterPath": "${workspaceFolder}/pipeline/venv/bin/python"
 }

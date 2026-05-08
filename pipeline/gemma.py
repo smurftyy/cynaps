@@ -123,7 +123,7 @@ def summarize_with_gemma(message: str, course: str, media_description: str = Non
                 "prompt": prompt,
                 "stream": False,
             },
-            timeout=60,
+            timeout=300,
         )
         response.raise_for_status()
         return response.json().get("response", "").strip()

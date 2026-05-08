@@ -15,3 +15,7 @@ chroma_store/
 .wwebjs_auth/
 .wwebjs_cache/
 seeds/*.txt
+
+# Backlog sync state
+last_sync.json
+listener/last_sync.json
